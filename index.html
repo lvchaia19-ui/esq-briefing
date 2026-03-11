@@ -90,10 +90,11 @@
     .question-label {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.55rem;
-      font-weight: 400;
+      font-weight: 300;
       line-height: 1.35;
       color: var(--text);
       margin-bottom: 28px;
+      letter-spacing: 0.02em;
     }
     .badge-opcional {
       font-family: 'Montserrat', sans-serif;
@@ -531,12 +532,6 @@
           singleSelections[stepId] = btn.dataset.val;
           if (hiddenId) document.getElementById(hiddenId).value = btn.dataset.val;
           nextBtn.disabled = false;
-          // Auto-advance after 300ms
-          setTimeout(() => {
-            if (nextBtnId === 'next-2') goTo(3);
-            else if (nextBtnId === 'next-3') goTo(4);
-            else if (nextBtnId === 'next-6') goTo(7);
-          }, 300);
         });
       });
     }
