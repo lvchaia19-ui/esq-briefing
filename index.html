@@ -592,7 +592,10 @@
       document.getElementById('h-nome-restaurante').value = document.getElementById('q1').value.trim();
       goTo(2);
     });
+    document.getElementById('next-2').addEventListener('click', () => goTo(3));
+    document.getElementById('next-3').addEventListener('click', () => goTo(4));
     document.getElementById('next-4').addEventListener('click', () => goTo(5));
+    document.getElementById('next-6').addEventListener('click', () => goTo(7));
     document.getElementById('next-5').addEventListener('click', () => {
       document.getElementById('h-site-referencia').value = document.getElementById('q5').value.trim();
       goTo(6);
